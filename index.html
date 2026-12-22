@@ -7,45 +7,61 @@
 <meta name="description" content="Hackathons, meetups and startup events in Singapore for students. Find someone to go with, or a team to join.">
 <meta property="og:title" content="Tag Along">
 <meta property="og:description" content="Startup events in Singapore, and people to go with.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://bap0eight.github.io/tag-along-sg/">
+<meta property="og:image" content="https://bap0eight.github.io/tag-along-sg/share.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0052f2">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230052f2'/><circle cx='12' cy='16' r='6' fill='%23ffffff'/><circle cx='21' cy='16' r='6' fill='%238ff0ff'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 <script>(()=>{let t;try{t=localStorage.getItem('tagalong-look')}catch{}document.documentElement.dataset.theme=t||'light'})()</script>
 </head>
 <body>
 <div class="shell">
 <aside class="side-nav">
-  <a class="brand" href="#top">Tag Along<small>Singapore</small></a>
+  <a class="brand" href="#events">Tag Along<small>Singapore</small></a>
   <nav aria-label="Main navigation">
     <a href="#events"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18M8 2v4M16 2v4M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></svg><span>Events</span></a>
     <a href="#people"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4.2a4 4 0 0 1 0 7.6M22 21v-1a6 6 0 0 0-4-5.6"/></svg><span>People</span></a>
-    <a href="#mine" id="mineNav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1.5 3h5L16 13h5"/></svg><span>Your posts</span></a>
+    <a href="#mine" id="mineNav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1.5 3h5L16 13h5"/></svg><span>Your posts</span><b id="mineCount"></b></a>
     <button type="button" id="suggestBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Suggest<i> an event</i></span></button>
   </nav>
+  <button class="theme" type="button" id="themeBtn" aria-label="Appearance: switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.500 10.500z"/></svg><span>Light or dark</span></button>
 </aside>
 <main id="top">
-  <header class="head">
-    <div>
-      <h1>Startup events in Singapore, and people to go with.</h1>
-      <p>Pick a hackathon, a meetup or a conference. Say you are going, or ask to join someone who is.</p>
-    </div>
-    <div class="actions">
-      <button class="btn line" type="button" id="themeBtn" aria-label="Appearance: switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.500 10.500z"/></svg><span>Appearance</span></button>
-      <button class="btn" type="button" id="postBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Find people to go with</button>
-    </div>
-  </header>
-  <section id="events" aria-label="Events">
+  <section id="v-events" aria-label="Events">
+    <header class="head">
+      <div>
+        <h1>Startup events in Singapore, and people to go with.</h1>
+        <p>Pick a hackathon, a meetup or a conference. Say you are going, or ask to join someone who is.</p>
+      </div>
+      <div class="actions"><button class="btn newpost" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Find people to go with</button></div>
+    </header>
     <div class="filters" id="filters" role="group" aria-label="Filter events"></div>
     <div id="list"><p class="quiet">Loading events…</p></div>
   </section>
-  <section id="people" class="panel">
-    <h2>People looking for company</h2>
-    <p class="lead">Contact details stay private. Only the person who posted sees who asked to join.</p>
-    <div id="board"><p class="quiet">Loading posts…</p></div>
+  <section id="v-people" aria-label="People" hidden>
+    <header class="head">
+      <div>
+        <h1>People looking for company</h1>
+        <p>Ask to join someone. Only the person who posted sees your contact details.</p>
+      </div>
+      <div class="actions"><button class="btn newpost" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Post that you are going</button></div>
+    </header>
+    <div class="panel" id="board"><p class="quiet">Loading posts…</p></div>
   </section>
-  <section id="mine" class="panel" hidden><h2>Your posts</h2><p class="lead">Requests appear here, on this device. Keep the private link to open them elsewhere.</p><div id="mineList"></div></section>
+  <section id="v-mine" aria-label="Your posts" hidden>
+    <header class="head">
+      <div>
+        <h1>Your posts</h1>
+        <p>Requests to join you appear here, on this device. Keep the private link to open them elsewhere.</p>
+      </div>
+    </header>
+    <div class="panel" id="mineList"><p class="quiet">Loading your posts…</p></div>
+  </section>
   <footer>
     <p>A student project from ESSEC Singapore. Not run by the event organisers, so check the official page before you go.</p>
     <p>Posts are deleted three days after the event. Remove yours at any time from "Your posts".</p>
@@ -53,7 +69,8 @@
 </main>
 </div>
 <dialog id="dlg"><form id="form" novalidate></form></dialog>
-<script src="config.js"></script>
-<script src="app.js?v=4"></script>
+<noscript>This page needs JavaScript to show the events.</noscript>
+<script src="config.js?v=5"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
