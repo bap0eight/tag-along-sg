@@ -1,6 +1,6 @@
-/* Same visual language as the Genius Team Hub: Outfit and Inter, brown and gold in dark, blue in light */
+/* Same visual language as the Genius Team Hub: Outfit and Inter, blue and white, navy in dark mode */
 :root{--bg:#f5f8fc;--side:#fff;--panel:#fff;--field:#fff;--ink:#1d304a;--muted:#586b83;--line:#dbe5f0;--edge:#71839a;--accent:#3267ac;--btn:#3267ac;--on:#fff;--sel:#e4eefa;--selline:#b9d0ec;--err:#b3261e;color-scheme:light}
-:root[data-theme=dark]{--bg:#181613;--side:#24211d;--panel:#24211d;--field:#211e19;--ink:#f4e9da;--muted:#bcae9c;--line:#4a4035;--edge:#97754d;--accent:#dfb889;--btn:#c9a676;--on:#211d18;--sel:#47392d;--selline:#71583f;--err:#ffb4a8;color-scheme:dark}
+:root[data-theme=dark]{--bg:#0c1626;--side:#122036;--panel:#122036;--field:#0e1a2d;--ink:#eaf2fc;--muted:#a6b8cf;--line:#263c5a;--edge:#5f7da3;--accent:#6fbdf7;--btn:#7cc1f5;--on:#0c1626;--sel:#1b3355;--selline:#35598a;--err:#ffb4a8;color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,Arial,sans-serif}
@@ -12,10 +12,10 @@ svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.7;stroke
 [hidden]{display:none!important}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .shell{display:grid;grid-template-columns:242px minmax(0,1fr);min-height:100vh}
-.side-nav{background:var(--side);border-right:1px solid var(--line);padding:30px 20px;position:sticky;top:0;height:100vh}
-.brand{display:block;font-size:32px;line-height:1;text-decoration:none;padding:0 11px}
-.brand small{display:block;font:500 14px/1.3 Inter,sans-serif;letter-spacing:0;color:var(--muted);margin-top:8px}
-nav{display:grid;gap:6px;margin-top:42px}
+.side-nav{background:var(--side);border-right:1px solid var(--line);padding:0 20px 30px;position:sticky;top:0;height:100vh}
+.brand{display:flex;flex-direction:column;justify-content:flex-end;min-height:128px;margin:0 -20px;padding:20px 31px;font-size:34px;line-height:1;text-decoration:none;color:#fff;background:radial-gradient(circle at 128% -62%,transparent 0 118px,#8ff0ff 119px 120px,#12a4ff 122px,transparent 190px),radial-gradient(circle at -34% 178%,#0a7bff 0 118px,#7be6ff 120px 121px,transparent 160px),linear-gradient(115deg,#0033c4,#0052f2 48%,#0a94ff)}
+.brand small{display:block;font:500 14px/1.3 Inter,sans-serif;letter-spacing:0;color:#fff;margin-top:8px}
+nav{display:grid;gap:6px;margin-top:24px}
 nav a,nav button{display:flex;align-items:center;gap:13px;width:100%;padding:11px;border:0;border-radius:8px;background:none;text-decoration:none;font-weight:500;font-size:15px;cursor:pointer;text-align:left}
 nav i{font-style:normal}
 nav a:hover,nav button:hover{background:var(--sel)}
@@ -58,7 +58,7 @@ h2{font-size:26px;line-height:1.2}
 .req{padding:14px 0 0;overflow-wrap:anywhere}
 footer{border-top:1px solid var(--line);margin-top:34px;padding-top:18px;color:var(--muted);font-size:15px}footer p{max-width:46em;margin-bottom:6px}
 dialog{border:1px solid var(--line);border-radius:14px;padding:0;width:min(560px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--panel);color:var(--ink)}
-dialog::backdrop{background:rgba(12,11,9,.66)}
+dialog::backdrop{background:rgba(9,24,48,.6)}
 form{padding:26px}
 form h2{margin-bottom:8px}
 label{display:block;font-weight:600;margin-top:18px}
@@ -76,9 +76,9 @@ fieldset{border:0;padding:0;margin:18px 0 0}legend{font-weight:600;padding:0}
 @media(max-width:1080px){.head{flex-direction:column}}
 @media(max-width:820px){
  .shell{display:block}
- .side-nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:18px}
- .brand{font-size:27px;padding:0}.brand small{display:inline;margin:0 0 0 9px}
- nav{display:flex;flex-wrap:wrap;gap:4px;margin:14px -9px 0}nav a,nav button{width:auto;padding:9px;gap:8px}
+ .side-nav{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);padding:0 18px 12px}
+ .brand{min-height:104px;margin:0 -18px;padding:18px;font-size:31px}
+ nav{display:flex;flex-wrap:wrap;gap:4px;margin:10px -9px 0}nav a,nav button{width:auto;padding:9px;gap:8px}
  main{padding:28px 18px 44px}
  h1{font-size:32px}.head{margin-bottom:26px}.actions{flex-wrap:wrap}
  .panel{padding:20px 18px}

@@ -107,7 +107,7 @@
     catch { online = false; }
     drawEvents(); drawPosts();
   }
-  $('#themeBtn').onclick = () => { const r = document.documentElement, t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('tagalong-theme', t); } catch {} };
+  $('#themeBtn').onclick = () => { const r = document.documentElement, t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('tagalong-look', t); } catch {} };
   $('#postBtn').onclick = () => postForm(); $('#suggestBtn').onclick = suggestForm;
   $('#dlg').addEventListener('click', e => { if (e.target === $('#dlg')) $('#dlg').close(); });
   const h = location.hash.match(/^#mine=([a-f0-9]+)\.([a-f0-9]+)$/);
