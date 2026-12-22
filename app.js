@@ -30,7 +30,7 @@
         el('div', { class: 'day' }, s ? String(s.getUTCDate()) : '?', el('small', {}, s ? range(e) : '')),
         el('div', {}, el('h3', {}, el('a', { href: safe(e.url), target: '_blank', rel: 'noopener' }, e.title)),
           el('p', { class: 'meta' }, [e.time, e.place].filter(Boolean).join(', ')),
-          e.text && el('p', { class: 'txt' }, e.text), e.note && el('p', { class: 'note' }, e.note)),
+          e.text && el('p', { class: 'txt' }, e.text), e.note && el('p', { class: 'note' }, e.note), el('p', { class: 'more' }, el('a', { href: safe(e.url), target: '_blank', rel: 'noopener' }, 'Official page'))),
         el('div', { class: 'side' }, e.price && el('strong', {}, e.price),
           el('button', { class: 'btn line', type: 'button', onclick: () => postForm(e.id) }, 'Go with someone'),
           n ? el('a', { class: 'count', href: '#people' }, n === 1 ? '1 person looking' : n + ' people looking') : null)));

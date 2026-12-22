@@ -32,6 +32,7 @@ nav a{text-decoration:none}nav a:hover,.linkbtn:hover{text-decoration:underline}
 .meta{color:var(--soft);margin-top:4px}
 .txt{margin-top:10px;max-width:36em}
 .note{margin-top:8px;font-weight:500}
+.more{margin-top:10px;color:var(--green);font-weight:500}
 .side{text-align:right;min-width:172px;display:flex;flex-direction:column;gap:10px;align-items:flex-end}
 .side .count{color:var(--soft)}
 #people,#mine{padding-top:84px}
@@ -68,5 +69,5 @@ fieldset{border:0;padding:0;margin:18px 0 0}legend{font-weight:700;padding:0}
  .side{grid-column:2;text-align:left;align-items:flex-start;margin-top:10px}
  .post{grid-template-columns:1fr}h2{font-size:31px}form{padding:22px}
 }
-@media(max-width:430px){nav a[href="#people"]{display:none}}
+@media(max-width:430px){nav a[href="#events"]{display:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
