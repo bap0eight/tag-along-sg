@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tag Along: startup events in Singapore, and people to go with</title>
+<meta name="description" content="Hackathons, meetups and startup events in Singapore for students. Find someone to go with, or a team to join.">
+<meta property="og:title" content="Tag Along">
+<meta property="og:description" content="Startup events in Singapore, and people to go with.">
+<meta name="theme-color" content="#0f4c3a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230f4c3a'/><circle cx='12' cy='16' r='6' fill='%23fff'/><circle cx='21' cy='16' r='6' fill='%23ffc83d'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar"><a class="brand" href="#events">Tag Along</a>
+    <nav><a href="#events">Events</a><a href="#people">People</a><button class="linkbtn" id="suggestBtn">Suggest an event</button></nav></div>
+  <div class="wrap hero">
+    <h1>Startup events in Singapore, and people to go with.</h1>
+    <p>Pick a hackathon, a meetup or a conference. Say you are going, or ask to join someone who is.</p>
+    <button class="btn sun" id="postBtn">Find people to go with</button>
+  </div>
+</header>
+<main class="wrap">
+  <section id="events">
+    <div class="filters" id="filters" role="group" aria-label="Filter events"></div>
+    <div id="list"><p class="quiet">Loading events…</p></div>
+  </section>
+  <section id="people">
+    <h2>People looking for company</h2>
+    <p class="lead">Contact details stay private. Only the person who posted sees who asked to join.</p>
+    <div id="board"><p class="quiet">Loading posts…</p></div>
+  </section>
+  <section id="mine" hidden><h2>Your posts</h2><p class="lead">Requests appear here, on this device. Keep the private link to open them elsewhere.</p><div id="mineList"></div></section>
+</main>
+<footer class="wrap">
+  <p>A student project from ESSEC Singapore. Not run by the event organisers, so check the official page before you go.</p>
+  <p>Posts are deleted three days after the event. Remove yours at any time from "Your posts".</p>
+</footer>
+<dialog id="dlg"><form id="form" novalidate></form></dialog>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
