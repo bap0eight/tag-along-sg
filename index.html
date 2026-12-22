@@ -7,40 +7,53 @@
 <meta name="description" content="Hackathons, meetups and startup events in Singapore for students. Find someone to go with, or a team to join.">
 <meta property="og:title" content="Tag Along">
 <meta property="og:description" content="Startup events in Singapore, and people to go with.">
-<meta name="theme-color" content="#0f4c3a">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230f4c3a'/><circle cx='12' cy='16' r='6' fill='%23fff'/><circle cx='21' cy='16' r='6' fill='%23ffc83d'/></svg>">
+<meta name="theme-color" content="#181613">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2324211d'/><circle cx='12' cy='16' r='6' fill='%23f4e9da'/><circle cx='21' cy='16' r='6' fill='%23c9a676'/></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=3">
+<script>(()=>{let t;try{t=localStorage.getItem('tagalong-theme')}catch{}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: light)').matches?'light':'dark')})()</script>
 </head>
 <body>
-<header class="top">
-  <div class="wrap bar"><a class="brand" href="#events">Tag Along</a>
-    <nav><a href="#events">Events</a><a href="#people">People</a><button class="linkbtn" id="suggestBtn">Suggest an event</button></nav></div>
-  <div class="wrap hero">
-    <h1>Startup events in Singapore, and people to go with.</h1>
-    <p>Pick a hackathon, a meetup or a conference. Say you are going, or ask to join someone who is.</p>
-    <button class="btn sun" id="postBtn">Find people to go with</button>
-  </div>
-</header>
-<main class="wrap">
-  <section id="events">
+<div class="shell">
+<aside class="side-nav">
+  <a class="brand" href="#top">Tag Along<small>Singapore</small></a>
+  <nav aria-label="Main navigation">
+    <a href="#events"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 10h18M8 2v4M16 2v4M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></svg><span>Events</span></a>
+    <a href="#people"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="4"/><path d="M2 21v-1a6 6 0 0 1 6-6h2a6 6 0 0 1 6 6v1M16 4.2a4 4 0 0 1 0 7.6M22 21v-1a6 6 0 0 0-4-5.6"/></svg><span>People</span></a>
+    <a href="#mine" id="mineNav" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13l3-8h12l3 8v6H3zM3 13h5l1.5 3h5L16 13h5"/></svg><span>Your posts</span></a>
+    <button type="button" id="suggestBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Suggest<i> an event</i></span></button>
+  </nav>
+</aside>
+<main id="top">
+  <header class="head">
+    <div>
+      <h1>Startup events in Singapore, and people to go with.</h1>
+      <p>Pick a hackathon, a meetup or a conference. Say you are going, or ask to join someone who is.</p>
+    </div>
+    <div class="actions">
+      <button class="btn line" type="button" id="themeBtn" aria-label="Appearance: switch between light and dark"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.500 10.500z"/></svg><span>Appearance</span></button>
+      <button class="btn" type="button" id="postBtn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Find people to go with</button>
+    </div>
+  </header>
+  <section id="events" aria-label="Events">
     <div class="filters" id="filters" role="group" aria-label="Filter events"></div>
     <div id="list"><p class="quiet">Loading events…</p></div>
   </section>
-  <section id="people">
+  <section id="people" class="panel">
     <h2>People looking for company</h2>
     <p class="lead">Contact details stay private. Only the person who posted sees who asked to join.</p>
     <div id="board"><p class="quiet">Loading posts…</p></div>
   </section>
-  <section id="mine" hidden><h2>Your posts</h2><p class="lead">Requests appear here, on this device. Keep the private link to open them elsewhere.</p><div id="mineList"></div></section>
+  <section id="mine" class="panel" hidden><h2>Your posts</h2><p class="lead">Requests appear here, on this device. Keep the private link to open them elsewhere.</p><div id="mineList"></div></section>
+  <footer>
+    <p>A student project from ESSEC Singapore. Not run by the event organisers, so check the official page before you go.</p>
+    <p>Posts are deleted three days after the event. Remove yours at any time from "Your posts".</p>
+  </footer>
 </main>
-<footer class="wrap">
-  <p>A student project from ESSEC Singapore. Not run by the event organisers, so check the official page before you go.</p>
-  <p>Posts are deleted three days after the event. Remove yours at any time from "Your posts".</p>
-</footer>
+</div>
 <dialog id="dlg"><form id="form" novalidate></form></dialog>
 <script src="config.js"></script>
-<script src="app.js?v=2"></script>
+<script src="app.js?v=3"></script>
 </body>
 </html>

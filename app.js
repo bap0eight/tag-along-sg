@@ -21,12 +21,12 @@
   function drawEvents() {
     const shown = events.filter(FILTERS[filter]).filter(e => !e.start || (e.end || e.start) >= today()).sort((a, b) => (a.start || '9999').localeCompare(b.start || '9999'));
     if (!shown.length) return $('#list').replaceChildren(el('p', { class: 'quiet' }, 'Nothing here right now. Know one? Suggest it.'));
-    const out = []; let month = '';
+    const out = []; let month = '', box;
     for (const e of shown) {
       const s = e.start ? d(e.start) : null, m = s ? MONTHS[s.getUTCMonth()] + ' ' + s.getUTCFullYear() : 'Date to be confirmed';
-      if (m !== month) { out.push(el('h2', { class: 'month' }, m)); month = m; }
+      if (m !== month) { box = el('section', { class: 'panel' }, el('h2', { class: 'month' }, m)); out.push(box); month = m; }
       const n = posts.filter(p => p.event === e.id).length;
-      out.push(el('article', { class: 'ev' },
+      box.append(el('article', { class: 'ev' },
         el('div', { class: 'day' }, s ? String(s.getUTCDate()) : '?', el('small', {}, s ? range(e) : '')),
         el('div', {}, el('h3', {}, el('a', { href: safe(e.url), target: '_blank', rel: 'noopener' }, e.title)),
           el('p', { class: 'meta' }, [e.time, e.place].filter(Boolean).join(', ')),
@@ -51,7 +51,7 @@
   }
 
   async function drawMine() {
-    const m = store.get(); $('#mine').hidden = !m.length; if (!m.length) return;
+    const m = store.get(); $('#mine').hidden = $('#mineNav').hidden = !m.length; if (!m.length) return;
     const rows = await Promise.all(m.map(async x => {
       const r = await send({ action: 'mine', id: x.id, secret: x.secret });
       if (!r.ok) { if (/not valid/.test(r.error || '')) store.set(store.get().filter(y => y.id !== x.id)); return el('p', { class: 'quiet' }, r.error); }
@@ -107,6 +107,7 @@
     catch { online = false; }
     drawEvents(); drawPosts();
   }
+  $('#themeBtn').onclick = () => { const r = document.documentElement, t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('tagalong-theme', t); } catch {} };
   $('#postBtn').onclick = () => postForm(); $('#suggestBtn').onclick = suggestForm;
   $('#dlg').addEventListener('click', e => { if (e.target === $('#dlg')) $('#dlg').close(); });
   const h = location.hash.match(/^#mine=([a-f0-9]+)\.([a-f0-9]+)$/);
