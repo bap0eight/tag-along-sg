@@ -1,0 +1,364 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Tag Along SG//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Startup events in Singapore
+X-WR-TIMEZONE:Asia/Singapore
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VEVENT
+UID:ftconnect@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270107T103000Z
+DTEND:20270107T140000Z
+SUMMARY:French Tech Connect\, January edition
+LOCATION:Abriza Rooftop\, 32 Tras Street
+DESCRIPTION:The monthly evening of La French Tech Singapore\, with founde
+ rs\, investors and people working in tech.\nRegistration required\, drin
+ ks at your own cost\nPrice: Free\nhttps://www.eventbrite.sg/e/french-tec
+ h-connect-january-edition-tickets-2007052896241
+URL:https://www.eventbrite.sg/e/french-tech-connect-january-edition-ticke
+ ts-2007052896241
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:n8n@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270111T100000Z
+DTEND:20270111T130000Z
+SUMMARY:n8n Asia Tour (waitlist)
+LOCATION:WeWork\, 30 Raffles Place
+DESCRIPTION:Meet the n8n team and people who build automations in Singapo
+ re.\nPrice: Free\nhttps://luma.com/n8n-chj4
+URL:https://luma.com/n8n-chj4
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:galette@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270113T103000Z
+DTEND:20270113T123000Z
+SUMMARY:Galette des Rois networking evening
+LOCATION:Eden\, Pullman Orchard
+DESCRIPTION:The French Chamber opens the year with galette and the French
+  business community.\nFood and two drinks included\nPrice: S$90\, member
+ s S$60\nhttps://www.fccsingapore.com/events/upcoming-events/e/event/gale
+ tte-des-rois-networking-event-1.html
+URL:https://www.fccsingapore.com/events/upcoming-events/e/event/galette-d
+ es-rois-networking-event-1.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:base44@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270114T110000Z
+DTEND:20270114T140000Z
+SUMMARY:Vibe Coders Jam Session with Base44
+LOCATION:Singapore\, address after approval
+DESCRIPTION:An evening of building small apps with AI\, run by AI Builder
+ s. A gentle first event if you do not code.\nThe host approves each regi
+ stration\nPrice: Free\nhttps://luma.com/base44jan14
+URL:https://luma.com/base44jan14
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sgjapan@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270115T040000Z
+DTEND:20270115T080000Z
+SUMMARY:Singapore-Japan Fast Track Pitch
+LOCATION:Singapore\, address after registration
+DESCRIPTION:Startups pitch solutions to companies looking for partners be
+ tween Singapore and Japan.\nPrice: Free\nhttps://luma.com/xr5y2h9c
+URL:https://luma.com/xr5y2h9c
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:sidequest@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270115T070000Z
+DTEND:20270115T090000Z
+SUMMARY:Side Quest at Lorong AI
+LOCATION:Lorong AI\, 69 Ayer Rajah Crescent\, one-north
+DESCRIPTION:Bring an AI project you never have time for and work on it ne
+ xt to other builders. A few people show what they made at the end.\nThe 
+ host approves each registration\nPrice: Free\nhttps://luma.com/dnz24vfn
+URL:https://luma.com/dnz24vfn
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spacebridge@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:SpaceBridge 2026/27
+LOCATION:Online
+DESCRIPTION:Student space hackathon. No engineering background needed\, a
+ nd teams form during the first round.\nYou can apply alone\nFinals in Si
+ ngapore 22 to 24 Feb\nPrice: Free\nhttps://www.spacebridge-sg.com/
+URL:https://www.spacebridge-sg.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:spacebridge-deadline@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Last day to sign up: SpaceBridge 2026/27
+DESCRIPTION:https://www.spacebridge-sg.com/
+URL:https://www.spacebridge-sg.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hacknroll@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270118
+SUMMARY:Hack&Roll 2027 (sign-ups closed)
+LOCATION:NUS CAPT and RC4
+DESCRIPTION:The big student hackathon by NUS Hackers. Already have a plac
+ e? Find teammates here.\n24 hours\nhttps://hacknroll.nushackers.org/
+URL:https://hacknroll.nushackers.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:oxylabs@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270116T073000Z
+DTEND:20270116T113000Z
+SUMMARY:200 OK: Web Data for AI Agents
+LOCATION:Singapore\, address after approval
+DESCRIPTION:A four-hour hackathon by AI Builders and Oxylabs\, for people
+  who are comfortable coding.\nThe host approves each registration\nPrice
+ : Free\nhttps://luma.com/oxylabssg
+URL:https://luma.com/oxylabssg
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:daytona@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270117T060000Z
+DTEND:20270117T100000Z
+SUMMARY:Daytona HackSprint: New Year Hack
+LOCATION:Singapore\, address after registration
+DESCRIPTION:One afternoon\, one prototype. Short enough to be a good firs
+ t hackathon.\nPrice: Free\nhttps://luma.com/daytona0117
+URL:https://luma.com/daytona0117
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:japandeep@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270120T080000Z
+DTEND:20270120T120000Z
+SUMMARY:Connect with Japanese Deep Tech Startups
+LOCATION:Singapore\, address after approval
+DESCRIPTION:Meet Japanese science startups looking at Singapore\, hosted 
+ by B71.\nThe host approves each registration\nPrice: Free\nhttps://luma.
+ com/p82se9gd
+URL:https://luma.com/p82se9gd
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:mktg@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270120T053000Z
+DTEND:20270120T093000Z
+SUMMARY:Marketing Engineering Workshop
+LOCATION:The Foundry\, 11 Prinsep Link
+DESCRIPTION:How brands get recommended by AI assistants\, with case studi
+ es. Aimed at founders and marketers.\nThe host approves each registratio
+ n\nPrice: Free\nhttps://luma.com/j406eo9s
+URL:https://luma.com/j406eo9s
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:hermes@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270120T100000Z
+DTEND:20270120T130000Z
+SUMMARY:Hermes AI Agent Night with Google DeepMind
+LOCATION:Singapore\, address after approval
+DESCRIPTION:Live demos of AI agents built with Gemini\, by OpenBuilder an
+ d Google DeepMind. More technical than most meetups.\nThe host approves 
+ each registration\, so apply early\nPrice: Free\nhttps://luma.com/zimn1v
+ d3
+URL:https://luma.com/zimn1vd3
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aisalon@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270121T100000Z
+DTEND:20270121T130000Z
+SUMMARY:AI Salon: From Prototype to Production
+LOCATION:Singapore\, address after approval
+DESCRIPTION:Talks and discussion on turning an AI demo into something peo
+ ple use.\nThe host approves each registration\nPrice: Free\nhttps://luma
+ .com/AI-Salon-Singapore-Jan-2027
+URL:https://luma.com/AI-Salon-Singapore-Jan-2027
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intuition@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270126
+SUMMARY:iNTUition V13.0
+LOCATION:Online\, opening and finals at NTU
+DESCRIPTION:Has a case study track as well as a coding track\, so busines
+ s students can compete. S$4\,600 in prizes.\nUniversity students\, teams
+  of 2 to 5. You can apply alone and ask for a team\n24-hour challenge\nh
+ ttps://intuition-v13-0-32403.devpost.com/
+URL:https://intuition-v13-0-32403.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:intuition-deadline@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:Last day to sign up: iNTUition V13.0
+DESCRIPTION:https://intuition-v13-0-32403.devpost.com/
+URL:https://intuition-v13-0-32403.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:founderpark@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270122T053000Z
+DTEND:20270122T100000Z
+SUMMARY:AGI Playground Founder Show
+LOCATION:Singapore\, address after approval
+DESCRIPTION:AI founders show what they are building\, hosted by Founder P
+ ark.\nThe host approves each registration\nPrice: Free\nhttps://luma.com
+ /unn3rz03
+URL:https://luma.com/unn3rz03
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:unicon@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:UNICON 2027
+LOCATION:NUS UTown
+DESCRIPTION:The student entrepreneurship conference of NUS\, with a start
+ up carnival and live pitches.\nTickets are open\nAll day\nhttps://unicon
+ .nusentre.com/register/
+URL:https://unicon.nusentre.com/register/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stockpitch@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270305
+SUMMARY:Nanyang Capital Stock Pitch Challenge
+LOCATION:Zoom and NTU
+DESCRIPTION:Pick a listed company\, build the model\, defend a buy or sel
+ l in front of Point72 judges. S$5\,000 in prizes.\nFor students of NUS\,
+  NTU\, SMU\, SUTD\, SUSS\, SIT or SIM\, teams of 1 to 4. ESSEC is not on
+  the list\, so ask the organisers first\nKick-off 29 Jan\, finals 4 Mar\
+ nhttps://nanyangcapitalspc.com/
+URL:https://nanyangcapitalspc.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:stockpitch-deadline@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+SUMMARY:Last day to sign up: Nanyang Capital Stock Pitch Challenge
+DESCRIPTION:https://nanyangcapitalspc.com/
+URL:https://nanyangcapitalspc.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yai@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+SUMMARY:YAI Youth AI Hackathon\, demo weekend
+LOCATION:Singapore\, venue to be announced
+DESCRIPTION:Build an AI project alone or in a team of up to four. There i
+ s a division for ages 18 to 24.\nAges 7 to 24\, projects due Sat 9 Jan\n
+ Finals and awards\nPrice: S$68\nhttps://yai.sg/
+URL:https://yai.sg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:yai-deadline@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Last day to sign up: YAI Youth AI Hackathon\, demo weekend
+DESCRIPTION:https://yai.sg/
+URL:https://yai.sg/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:beyondbinary@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270209
+DTEND;VALUE=DATE:20270214
+SUMMARY:NTU Beyond Binary Techathon
+LOCATION:Online and NTU
+DESCRIPTION:Choose between an idea track and a coding track. For students
+  of local universities\, so check with the organisers if you are at ESSE
+ C.\nTeams of 2 to 5\, at least one woman per team\nFive days\nhttps://nt
+ u-beyond-binary-2027.devpost.com/
+URL:https://ntu-beyond-binary-2027.devpost.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:pitchnight@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART:20270311T110000Z
+DTEND:20270311T140000Z
+SUMMARY:Startup Valley Pitch Night
+LOCATION:The Vibe\, 60 Paya Lebar Road
+DESCRIPTION:Short founder pitches with investor questions\, then open net
+ working.\nPrice: From $10\nhttps://startupvalley.club/events/singapore-2
+ 027-03-11
+URL:https://startupvalley.club/events/singapore-2027-03-11
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:gitex@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270526
+DTEND;VALUE=DATE:20270529
+SUMMARY:GITEX AI Asia 2027
+LOCATION:Singapore\, check the venue on the official page
+DESCRIPTION:A large tech and startup show with a pitch competition.\nThre
+ e days\nhttps://gitexasia.com/
+URL:https://gitexasia.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:superai@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270910
+SUMMARY:SuperAI Singapore
+LOCATION:Marina Bay Sands
+DESCRIPTION:One of the biggest AI conferences in Asia.\nTwo days\nhttps:/
+ /www.superai.com/
+URL:https://www.superai.com/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:switch@tag-along-sg
+DTSTAMP:20261224T100556Z
+DTSTART;VALUE=DATE:20271102
+DTEND;VALUE=DATE:20271105
+SUMMARY:SWITCH 2027
+LOCATION:Marina Bay Sands Expo
+DESCRIPTION:The Singapore Week of Innovation and Technology\, with more t
+ han 400 exhibitors.\nThree days\nhttps://www.switchsg.org/
+URL:https://www.switchsg.org/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

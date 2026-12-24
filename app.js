@@ -44,7 +44,30 @@
     if (e.deadline) return { text: 'Sign up by ' + short(e.deadline) };
     return null;
   }
-  const FILTERS = { All: () => true, Hackathons: e => e.type === 'Hackathon', Meetups: e => e.type === 'Meetup' || e.type === 'Workshop', Conferences: e => e.type === 'Conference', Pitches: e => e.type === 'Pitch' || e.type === 'Competition', Free: e => e.price === 'Free', 'French community': e => e.french };
+  const FILTERS = { All: () => true, Hackathons: e => e.type === 'Hackathon', Meetups: e => e.type === 'Meetup' || e.type === 'Workshop', Conferences: e => e.type === 'Conference', Pitches: e => e.type === 'Pitch' || e.type === 'Competition', Free: e => e.price === 'Free', 'No coding needed': e => e.nocode, 'French community': e => e.french };
+
+  // Text for a group chat: what is on in the next two weeks and which sign-ups end soon
+  function digest() {
+    const soon = events.filter(live).filter(e => e.start).sort(byDate), near = soon.filter(e => daysTo(e.start) <= 14), list = (near.length > 3 ? near : soon.filter(e => !(signup(e) || {}).shut).slice(0, 6)).filter(e => !(signup(e) || {}).shut);
+    const line = e => { const t = (e.time || '').match(/^\d\d:\d\d/); return short(e.start) + (e.end ? ' to ' + short(e.end) : '') + (t ? ', ' + t[0] : '') + ': ' + e.title + (e.price ? ' (' + e.price.replace('Free', 'free') + ')' : '') + (e.status === 'waitlist' ? ', waitlist only' : '') + '\n' + safe(e.url); };
+    const ends = soon.filter(e => e.deadline && !signup(e).shut && !(e.opens > today()) && daysTo(e.deadline) <= 14).sort((x, y) => x.deadline.localeCompare(y.deadline));
+    return ['Startup events coming up in Singapore', ...list.map(line), ends.length && 'Sign-ups ending soon: ' + ends.map(e => e.title + ' (' + short(e.deadline) + ')').join(', '), 'All events, and people to go with: ' + location.origin + location.pathname].filter(Boolean).join('\n\n');
+  }
+  const panel = (...kids) => { $('#form').onsubmit = ev => ev.preventDefault(); $('#form').replaceChildren(...kids); if (!$('#dlg').open) $('#dlg').showModal(); };
+  const closeBtn = () => el('button', { class: 'btn line', type: 'button', onclick: () => $('#dlg').close() }, 'Close');
+  function digestForm() {
+    const box = el('textarea', { rows: 14, 'aria-label': 'Message to copy', class: 'digest' }); box.value = digest();
+    panel(el('h2', {}, 'Send the list to a group'), el('p', { class: 'meta' }, 'The next events, ready to paste in WhatsApp or Telegram. Edit it if you like.'), box,
+      el('div', { class: 'row' }, el('button', { class: 'btn', type: 'button', onclick: async x => { const b = x.currentTarget; try { await navigator.clipboard.writeText(box.value); b.textContent = 'Copied'; } catch { box.select(); b.textContent = 'Selected, now copy it'; } } }, 'Copy the message'),
+        el('a', { class: 'btn line', target: '_blank', rel: 'noopener', href: 'https://wa.me/', onclick: x => { x.currentTarget.href = 'https://wa.me/?text=' + encodeURIComponent(box.value); } }, 'Open WhatsApp'), closeBtn()));
+    box.setSelectionRange(0, 0); box.scrollTop = 0;
+  }
+  function calendarForm() {
+    const feed = location.origin + location.pathname.replace(/[^/]*$/, '') + 'events.ics', web = feed.replace(/^https?:/, 'webcal:');
+    panel(el('h2', {}, 'Every event in your calendar'), el('p', { class: 'meta' }, 'Subscribe once. New events and sign-up deadlines then appear on their own, usually within a day.'),
+      el('p', { class: 'subs' }, el('a', { class: 'btn', target: '_blank', rel: 'noopener', href: 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent(web) }, 'Google Calendar'), el('a', { class: 'btn line', href: web }, 'Apple or Outlook'), el('button', { class: 'btn line', type: 'button', onclick: x => copy(feed, x.currentTarget) }, 'Copy the link')),
+      el('div', { class: 'row' }, closeBtn()));
+  }
 
   function drawFilters() { $('#filters').replaceChildren(...Object.keys(FILTERS).map(f => el('button', { type: 'button', 'aria-pressed': String(f === filter), onclick: () => { filter = f; drawFilters(); drawEvents(); } }, f))); }
   function range(e) { const a = d(e.start), b = e.end && d(e.end); if (!b) return DAYS[a.getUTCDay()]; return 'to ' + b.getUTCDate() + (b.getUTCMonth() !== a.getUTCMonth() ? ' ' + MONTHS[b.getUTCMonth()].slice(0, 3) : ''); }
@@ -161,10 +184,10 @@
     drawEvents(); drawPosts();
   }
   $('#themeBtn').onclick = () => { const r = document.documentElement, t = r.dataset.theme === 'dark' ? 'light' : 'dark'; r.dataset.theme = t; try { localStorage.setItem('tagalong-look', t); } catch {} };
-  document.querySelectorAll('.newpost').forEach(b => { b.onclick = () => postForm(only); }); $('#suggestBtn').onclick = suggestForm;
+  document.querySelectorAll('.newpost').forEach(b => { b.onclick = () => postForm(only); }); $('#suggestBtn').onclick = suggestForm; $('#digestBtn').onclick = digestForm; $('#calBtn').onclick = calendarForm;
   // A tap outside closes the window only when nothing would be lost
   let down = null; $('#dlg').addEventListener('pointerdown', e => { down = e.target; });
-  $('#dlg').addEventListener('click', e => { if (e.target === $('#dlg') && down === $('#dlg') && ![...$('#form').querySelectorAll('textarea,input:not([type=radio])')].some(i => i.value !== i.defaultValue)) $('#dlg').close(); });
+  $('#dlg').addEventListener('click', e => { if (e.target === $('#dlg') && down === $('#dlg') && ![...$('#form').querySelectorAll('textarea:not(.digest),input:not([type=radio])')].some(i => i.value !== i.defaultValue)) $('#dlg').close(); });
 
   // One screen at a time: #events, #people, #mine, or #e=ID for a shared event
   let view = '';

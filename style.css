@@ -34,6 +34,8 @@ h1{font-size:40px;line-height:1.12;max-width:15em;text-wrap:balance}
 .filters button{background:none;border:1px solid transparent;border-radius:8px;padding:8px 15px;cursor:pointer;color:var(--muted);font-weight:500;font-size:15px}
 .filters button:hover{color:var(--ink)}
 .filters button[aria-pressed=true]{background:var(--sel);border-color:var(--selline);color:var(--ink);font-weight:600}
+.tools{display:flex;flex-wrap:wrap;gap:8px 24px;margin:-6px 0 22px}.tools .linkbtn{color:var(--accent);font-weight:500;text-decoration:underline;text-underline-offset:3px;padding:4px 0}
+.digest{min-height:300px;margin-top:16px}.subs{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0 6px}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;margin-bottom:22px;scroll-margin-top:22px}
 h2{font-size:26px;line-height:1.2}
 .panel h2.month{padding-bottom:18px}
